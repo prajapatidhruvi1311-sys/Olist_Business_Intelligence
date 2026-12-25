@@ -1,0 +1,6 @@
+pandas==3.1.2
+SQLAlchemy==2.1.10
+pg8000
+matplotlib
+seaborn
+jupyter
